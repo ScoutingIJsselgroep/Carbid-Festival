@@ -10,6 +10,17 @@
 
 <div class="blocked-page">
 
+	<div class="row">
+		<div class="block image contain">
+			<img src="img/geschoten-500.png" alt="Niet geschoten is altijd mis!" />
+		</div>
+		<div class="block text">
+			<h2>Niet geschoten is altijd mis!</h2>
+			<p>In 2025 waren we wederom geïnspireerd door onze vriend Vladimir Poetin, zijn collega Benjamin Netanyahu, en een handje vol enthousiaste Ajax "supporters".<br />
+				Maar de belangrijkste reden voor het thema van dit jaar was dat deze jaarwisseling de laatste keer was dat we tussen 18.00 en 02.00 vuurwerk af mochten steken.</p>
+		</div>
+	</div>
+
 
 	<div class="row">
 		<div class="block text">
