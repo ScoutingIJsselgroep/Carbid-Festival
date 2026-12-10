@@ -32,7 +32,7 @@
 				mocht dat niet mogelijk zijn dan een zo hoog mogelijke resolutie.</p>
 				
 
-			<p>Hieronder alle sponsors die ons voor editie 2025 (weer) steunen bij het mogelijk maken van ons evenement, dank daarvoor allemaal!</p>
+			<p>Hieronder alle sponsors die ons voor editie 2026 (weer) steunen bij het mogelijk maken van ons evenement, dank daarvoor allemaal!</p>
 
 		</div>
 
@@ -47,6 +47,12 @@
 </div>
 
 <div class="listrow">
+
+	<a href="tel:+31639192707"><img src="sponsors/mh-techniek.svg" alt="" /></a>
+
+	<a><img src="sponsors/walgemoed.png" alt="" /></a>
+
+	<a href="http://www.dijkermanrietdekkers.nl/" target="_blank"><img src="sponsors/dijkermanrietdekkers.jpg" alt="" /></a>
 
 	<a href="https://vogelstuinentechniek.nl/" target="_blank"><img src="sponsors/vogels.svg" alt="" /></a>
 
@@ -101,15 +107,12 @@
 	<a href="https://tsb-ict.nl/" target="_blank"><img class="sponsor" src="sponsors/tsb.svg" alt="" /></a>
 
 	<a href="http://www.tuwi.nl/" target="_blank"><img class="sponsor" src="sponsors/tuwi.svg" alt="" /></a>
-
-	<a href="https://mcdonaldsrestaurant.nl/deventer" target="_blank"><img class="sponsor" src="sponsors/mcdonalds.svg" alt="" /></a>
-
+	
 	<a href="https://autovakmeester.nl/vestiging/preuter/" target="_blank"><img class="sponsor" src="sponsors/autovakmeester-preuter.svg" alt="" /></a>
 
 	<a href="https://higron.nl/nl" target="_blank"><img class="sponsor" src="sponsors/higron.svg" alt="" /></a>
 
-	<a href="https://www.mfe.nl/" target="_blank"><img class="sponsor" src="sponsors/mfe.svg" alt="" /></a>
-
+	
 	<a href="https://www.loxam.nl/" target="_blank"><img class="sponsor" src="sponsors/loxam.svg" alt="" /></a>
 
 	<a href="https://dehoutenhollander.nl/nl" target="_blank"><img class="sponsor" src="sponsors/de-houten-hollander.svg" alt="" /></a>
@@ -117,7 +120,9 @@
 	<a href="http://www.scouting-ijsselgroep.nl/" target="_blank"><img src="sponsors/ijsselgroep.svg" alt="" /></a>
 
 	<a title="Sponsorfolder Carbid Festival" href="mailto:carbidfestival@gmail.com?subject=Interesse%20als%20sponsor"><img src="sponsors/uwlogohier.png" alt="" /></a>
-
+	
+	{{-- <a href="https://www.mfe.nl/" target="_blank"><img class="sponsor" src="sponsors/mfe.svg" alt="" /></a> --}}
+	{{-- <a href="https://mcdonaldsrestaurant.nl/deventer" target="_blank"><img class="sponsor" src="sponsors/mcdonalds.svg" alt="" /></a> --}}
 	{{-- <a href="https://www.tuinengaschilderwerken.nl/" target="_blank"><img src="sponsors/tuinenga.png" alt="" /></a> --}}
 	{{-- <a href="mailto:info@adviesbureautjallema.nl"><img src="sponsors/adviesbureau_tjallema.png" alt="" /></a> --}}
 </div>
