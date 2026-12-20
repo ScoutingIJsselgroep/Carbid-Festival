@@ -127,6 +127,7 @@
 	{{-- <a href="mailto:info@adviesbureautjallema.nl"><img src="sponsors/adviesbureau_tjallema.png" alt="" /></a> --}}
 </div>
 
+<?php /*
 <div class="blocked-page">
 
 	<div class="row">
@@ -153,7 +154,6 @@
 
 </div>
 
-<?php /*
 
 <div class="listrow">
 

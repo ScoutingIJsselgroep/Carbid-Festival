@@ -17,13 +17,14 @@
 	</div>
 	
 	<div class="row">
-		<div class="block image contain">
-			<img src="img/geschoten-500.png" alt="Niet geschoten is altijd mis!" />
+		<div class="block image cover">
+			<img src="img/gta-carbid-city.png" alt="GTA: Carbid City" />
 		</div>
 		<div class="block text">
-			<h2>Thema 2026</h2>
-			<p>Elk jaar hebben we een thema om het Carbid Festival een beetje aan te kleden.</p>
-			<p>Voor dit jaar zoeken we nog wat inspiratie, maar we hebben nog tot de 31e, dus dat moet vast goed komen.</p>
+			<h2>GTA: Carbid City</h2>
+			<p>Eén van de meest belangrijke momenten van 2026 was toch wel de nieuwe game: GTA!</p>
+			<p>Daarom dit jaar een speciale editie van het Carbid Festival met als thema: GTA: Carbid City!</p>
+			<p>No rules... Just booms!</p>
 			<p>Bekijk de eerdere thema&#39;s <a href="geschiedenis">terugkijken</a>.</p>
 		</div>
 	</div>
@@ -37,8 +38,8 @@
 				Dat kan zijn van het regelen van de vergunning aanvraag, het beheren van het geld, onderhouden van de melkbussen tot het verzinnen van een leuk thema en aankleding of de promotie van het Carbid Festival.</p>
 			<p>Lijkt het je leuk om mee te helpen met een van deze taken, of heb je zelf een leuk idee, <a href="mailto:carbidfestival@gmail.com">mail ons dan!</a></p>
 		</div>
-		<div class="block image contain">
-			<img src="img/Op-kantoor-versus-thuiswerken.jpg" alt="Thuis werken" />
+		<div class="block image cover">
+			<img src="img/vrijwilligers.png" alt="Vrijwilligers" />
 		</div>
 	</div>
 	
