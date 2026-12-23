@@ -56,6 +56,10 @@
 
 	<a href="https://vogelstuinentechniek.nl/" target="_blank"><img src="sponsors/vogels.svg" alt="" /></a>
 
+	<a class="text-sponsor">
+		<span>Overbeek Cloud IT Consulting B.V.</span>
+	</a>
+
 	<a href="https://looox.nl/" target="_blank"><img src="sponsors/looox-green.svg" alt="" /></a>
 
 	<a href="https://oaxliving.com/" target="_blank"><img src="sponsors/oaxliving.svg" alt="" /></a>	

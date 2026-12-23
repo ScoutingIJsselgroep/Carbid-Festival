@@ -1416,3 +1416,11 @@ color: #df00aa;
 	content: "\ea3c";
 
 }
+.text-sponsor {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.text-sponsor span {
+	line-height: 30px;
+}
